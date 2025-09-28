@@ -1,0 +1,97 @@
+/* Gotham / Batman theme palette */
+:root {
+  /* Base neutrals */
+  --vt-c-white: #f7f7fb;
+  --vt-c-white-soft: #ececf2;
+  --vt-c-white-mute: #e4e4ec;
+
+  /* Gotham nights */
+  --vt-c-black: #0b0f17; /* near-black navy */
+  --vt-c-black-soft: #0f1624;
+  --vt-c-black-mute: #141c2c;
+
+  /* Accent (Bat-signal yellow) */
+  --vt-c-accent: #f8d23c;
+  --vt-c-accent-strong: #ffd400;
+  --vt-c-indigo: #99a4c2; /* muted steel for light mode headings */
+
+  --vt-c-divider-light-1: rgba(40, 44, 52, 0.28);
+  --vt-c-divider-light-2: rgba(40, 44, 52, 0.12);
+  --vt-c-divider-dark-1: rgba(129, 140, 169, 0.55);
+  --vt-c-divider-dark-2: rgba(129, 140, 169, 0.38);
+
+  --vt-c-text-light-1: #1f2937;
+  --vt-c-text-light-2: rgba(31, 41, 55, 0.7);
+  --vt-c-text-dark-1: #e6e8ef;
+  --vt-c-text-dark-2: rgba(230, 232, 239, 0.72);
+}
+
+/* semantic color variables for this project */
+:root {
+  --color-background: var(--vt-c-white);
+  --color-background-soft: var(--vt-c-white-soft);
+  --color-background-mute: var(--vt-c-white-mute);
+
+  --color-border: var(--vt-c-divider-light-2);
+  --color-border-hover: var(--vt-c-divider-light-1);
+
+  --color-heading: var(--vt-c-text-light-1);
+  --color-text: var(--vt-c-text-light-1);
+
+  --color-accent: var(--vt-c-accent);
+  --color-accent-strong: var(--vt-c-accent-strong);
+
+  --section-gap: 160px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: var(--vt-c-black);
+    --color-background-soft: var(--vt-c-black-soft);
+    --color-background-mute: var(--vt-c-black-mute);
+
+    --color-border: var(--vt-c-divider-dark-2);
+    --color-border-hover: var(--vt-c-divider-dark-1);
+
+    --color-heading: var(--vt-c-text-dark-1);
+    --color-text: var(--vt-c-text-dark-2);
+    --color-accent: var(--vt-c-accent);
+    --color-accent-strong: var(--vt-c-accent-strong);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: var(--color-background);
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+  line-height: 1.6;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden; /* prevent layout from creating huge horizontal scrolls */
+}

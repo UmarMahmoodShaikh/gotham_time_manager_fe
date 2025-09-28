@@ -1,0 +1,29 @@
+@import './base.css';
+
+#app {
+  max-width: none; /* allow full-bleed app layout */
+  margin: 0;
+  padding: 0; /* App.vue provides padding where needed */
+  font-weight: normal;
+}
+
+/* Links use accent color matching Bat-signal */
+.a,
+.green {
+  text-decoration: none;
+  color: var(--color-accent);
+  transition: 0.2s ease;
+  padding: 2px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: color-mix(in oklab, var(--color-accent) 20%, transparent);
+  }
+}
+
+/* Remove demo grid centering so our dashboard can control layout */
+@media (min-width: 1024px) {
+  body { display: block; }
+  #app { display: block; padding: 0; }
+}
